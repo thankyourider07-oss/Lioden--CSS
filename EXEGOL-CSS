@@ -1,0 +1,61 @@
+css/* --- KING EXEGOL: SITH EMPIRE LAYOUT --- */
+
+/* 1. Global Dark Background */
+body {
+    background: url('https://unsplash.com') no-repeat center center fixed;
+    background-size: cover;
+    color: #b0b3b8 !important;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/* 2. Sith Red Accent Links & Navigation */
+a:link, a:visited {
+    color: #ff3333 !important;
+    text-shadow: 0 0 5px #ff0000;
+    transition: 0.3s;
+}
+a:hover, a:active {
+    color: #ff9999 !important;
+    text-shadow: 0 0 10px #ff3333, 0 0 20px #ff0000;
+}
+
+/* 3. Deep Black Imperial Control Panels */
+.topbar, .navbar, .panel, .box, .card, div.container.main {
+    background: rgba(10, 10, 12, 0.90) !important;
+    border: 1px solid #ff0000 !important;
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.2);
+    border-radius: 4px;
+}
+
+/* 4. Table Headers & Sith Text Glow */
+th {
+    background: linear-gradient(180deg, #1a0505, #000000) !important;
+    color: #ff3333 !important;
+    text-shadow: 0 0 8px #ff0000;
+    border-bottom: 2px solid #ff0000 !important;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* 5. Alternating Row Colors */
+td, .table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(15, 15, 18, 0.8) !important;
+    color: #d1d4dc !important;
+    border: 1px solid #222 !important;
+}
+
+/* 6. Electric Blue Mane / Mngwa Accent Feature */
+/* This highlights specific alerts in an electric blue to match his markings */
+.alert-info, .badge-info {
+    background-color: #4a6fa5 !important;
+    color: #ffffff !important;
+    border: 1px solid #8a2be2 !important;
+    box-shadow: 0 0 10px #4a6fa5;
+}
+
+/* 7. Progress Bars (Energy, Hunger) Custom Red Glow */
+.progress, .progress-bar {
+    background-color: #222 !important;
+    background-image: linear-gradient(to right, #ff0000, #990000) !important;
+    box-shadow: 0 0 8px #ff0000;
+}
